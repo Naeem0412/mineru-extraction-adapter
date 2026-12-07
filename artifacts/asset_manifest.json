@@ -1,0 +1,61 @@
+{
+  "schema": "mineru.asset_manifest",
+  "schema_version": "1.0",
+  "source_zip": "/content/complex-zip-output/complex-test.zip",
+  "total_assets": 4,
+  "assets": [
+    {
+      "asset_id": "asset-1",
+      "path": "images/page_0_table_4.jpg",
+      "asset_type": "image",
+      "extension": ".jpg",
+      "size_bytes": 32450,
+      "sha256": "a33fc598d685a7e7cfdbfd6ec0f33fc56c57e56892b0e81bd32826534317a4fc",
+      "page_idx": 0,
+      "block_index": 4,
+      "association_method": "filename_pattern_inferred",
+      "verified_association": false,
+      "source": "mineru_zip"
+    },
+    {
+      "asset_id": "asset-2",
+      "path": "markdown.md",
+      "asset_type": "text",
+      "extension": ".md",
+      "size_bytes": 305,
+      "sha256": "a5d991e325dc7e6f3b4986faa12669e28dd82924a665e637ddc76a251f98a707",
+      "page_idx": null,
+      "block_index": null,
+      "association_method": "unresolved",
+      "verified_association": false,
+      "source": "mineru_zip"
+    },
+    {
+      "asset_id": "asset-3",
+      "path": "middle_json.json",
+      "asset_type": "metadata",
+      "extension": ".json",
+      "size_bytes": 3791,
+      "sha256": "9c2cc7fd94b494b3efc6bdc0e99faa7c54f19174a8bcff8326844ea131c0982f",
+      "page_idx": null,
+      "block_index": null,
+      "association_method": "unresolved",
+      "verified_association": false,
+      "source": "mineru_zip"
+    },
+    {
+      "asset_id": "asset-4",
+      "path": "structured_content.json",
+      "asset_type": "metadata",
+      "extension": ".json",
+      "size_bytes": 2680,
+      "sha256": "9edcd8c1e6d34ccf970175aeae3ced748db9cc38fb45e63455fe15e60b8fd077",
+      "page_idx": null,
+      "block_index": null,
+      "association_method": "unresolved",
+      "verified_association": false,
+      "source": "mineru_zip"
+    }
+  ],
+  "warnings": []
+}
